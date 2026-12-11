@@ -1,0 +1,56 @@
+#!/usr/bin/env python3
+# @zunder.name   GitHub
+# @zunder.prefix github
+# @zunder.glyph
+# @zunder.help github — signed-in status, open counts, log in or out
+# @zunder.help github setup — opens the token page; type `github setup ` then paste your token and press Enter
+# @zunder.help github logout — forget the saved token
+# @zunder.help github pr|issue [text] — your open ones, filtered by text as you type
+# @zunder.help github pr|issue search <text>⏎ — searches GitHub (owner/repo#N opens that item directly)
+# @zunder.help github pr|issue new <owner/repo> ... — the create wizard (the empty-query row shows the fields)
+# @zunder.help github pr|issue sort — change the list order
+# @zunder.help github repo [text] — your repos (My Latest), filtered by text; `repo starred`, `repo search <text>⏎`, `repo sort`
+# @zunder.help github notifications [text] — unread notifications; `notifications all` includes read ones
+# @zunder.help github workflow <owner/repo> [text] — recent workflow runs, filtered by title/branch/commit
+# @zunder.help github workflow <owner/repo> dispatch — dispatch wizard: <file-or-id> ref:<branch> [input:value ...]
+# @zunder.help github discussion [text] — your discussions, filtered by text; `discussion search <text>⏎` / `sort`
+# @zunder.help github project [text] — your open projects; `project all|closed [text]`, `project details <id>`
+# @zunder.help github package [text] — your packages (all 6 types); `package versions <type>:<name>`
+# @zunder.help github stats — your follower/star/PR/issue/commit counts, one summary row
+# GitHub: a port of the Raycast "GitHub" extension (raycast/extensions). Phase 5d: Stats. All 5 phases complete.
+import json, os, sys
+
+sys.dont_write_bytecode = True
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(sys.argv[0])), "github.d"))
+import core as C
+import router as R
+
+
+def show(q):
+    try: rows = R.build(q)
+    except Exception as e:
+        import syslog, traceback
+        syslog.syslog(traceback.format_exc()[:2000])
+        rows = [C.R(f"GitHub: {type(e).__name__}: {e}", "unexpected, Enter goes back", {"fill": "github "}, "error", C.G_ERR)]
+    for row in rows: print(json.dumps(row, ensure_ascii=False))
+def guarded(fn, *args):
+    try: return fn(*args)
+    except Exception as e:
+        C.report(e)
+        sys.exit(1)
+def request(a):
+    import verbs as V
+    if not V.valid_act(a[1:]):
+        C.notify("GitHub: bad request")
+        sys.exit(2)
+    return V.run(*a[1:])
+def main(a):
+    if a == ["--selftest"]:
+        if not sys.stdout.isatty(): sys.exit("github: --selftest needs a terminal")
+        import selftest
+        selftest.run()
+    elif a[:1] == ["--act"]: guarded(request, a)
+    else: show(a[0] if a else "")
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

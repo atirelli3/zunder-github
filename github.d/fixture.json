@@ -1,0 +1,158 @@
+{
+  "user": {
+    "login": "octocat", "id": 1, "node_id": "MDQ6VXNlcjE=", "avatar_url": "https://avatars.githubusercontent.com/u/1",
+    "html_url": "https://github.com/octocat", "type": "User", "site_admin": false, "name": "The Octocat",
+    "company": null, "blog": "", "location": null, "email": null, "bio": null,
+    "public_repos": 8, "followers": 20, "following": 0, "created_at": "2011-01-25T18:44:36Z", "updated_at": "2026-01-01T00:00:00Z"
+  },
+  "scopes_full": "repo, notifications, read:org, read:user, read:packages, project",
+  "scopes_partial": "repo, read:user",
+  "scopes_parent": "repo, notifications, admin:org, user, write:packages, project",
+  "error_401": {"message": "Bad credentials", "documentation_url": "https://docs.github.com/rest"},
+  "error_403_rate": {"message": "API rate limit exceeded for user ID 1."},
+  "error_403_perm": {"message": "Resource not accessible by personal access token"},
+  "graphql_ok": {"data": {"viewer": {"login": "octocat"}}},
+  "graphql_rate_limited": {"data": null, "errors": [{"type": "RATE_LIMITED", "message": "API rate limit already exceeded for user ID 1."}]},
+  "graphql_rate_limit_variant": {"data": null, "errors": [{"type": "RATE_LIMIT", "message": "API rate limit already exceeded for user ID 1."}]},
+  "graphql_error": {"data": null, "errors": [{"type": "NOT_FOUND", "path": ["repository"], "message": "Could not resolve to a Repository with the name 'x/y'."}]},
+  "tokens": {
+    "classic": "ghp_aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "oauth": "gho_bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "fine": "github_pat_ccccccccccccccccccccccdddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd"
+  },
+  "pr_search_item": {
+    "number": 42, "title": "Fix the thing", "state": "open", "draft": false, "html_url": "https://github.com/octocat/hello-world/pull/42",
+    "repository_url": "https://api.github.com/repos/octocat/hello-world", "updated_at": "2026-01-10T12:00:00Z", "created_at": "2026-01-01T00:00:00Z",
+    "comments": 2, "body": "Fixes the thing.", "user": {"login": "octocat"}, "node_id": "PR_kwABC", "labels": [{"name": "bug"}],
+    "assignees": [{"login": "octocat"}], "milestone": {"title": "v1.0"}, "pull_request": {"merged_at": null}
+  },
+  "issue_search_item": {
+    "number": 7, "title": "Something is broken", "state": "open", "state_reason": null,
+    "html_url": "https://github.com/octocat/hello-world/issues/7", "repository_url": "https://api.github.com/repos/octocat/hello-world",
+    "updated_at": "2026-01-05T08:00:00Z", "created_at": "2026-01-02T00:00:00Z", "comments": 0, "body": "", "user": {"login": "octocat"},
+    "node_id": "I_kwXYZ", "labels": [], "assignees": [], "milestone": null
+  },
+  "pr_full": {
+    "number": 42, "title": "Fix the thing", "state": "open", "draft": false, "merged": false, "mergeable": true, "mergeable_state": "clean",
+    "html_url": "https://github.com/octocat/hello-world/pull/42", "repository_url": "https://api.github.com/repos/octocat/hello-world",
+    "updated_at": "2026-01-10T12:00:00Z", "created_at": "2026-01-01T00:00:00Z", "comments": 2, "body": "Fixes the thing.",
+    "user": {"login": "octocat"}, "node_id": "PR_kwABC", "labels": [{"name": "bug"}], "assignees": [{"login": "octocat"}],
+    "milestone": {"title": "v1.0"}, "head": {"ref": "fix-branch"}, "base": {"ref": "main"}, "auto_merge": null
+  },
+  "issue_full": {
+    "number": 7, "title": "Something is broken", "state": "open", "state_reason": null,
+    "html_url": "https://github.com/octocat/hello-world/issues/7", "repository_url": "https://api.github.com/repos/octocat/hello-world",
+    "updated_at": "2026-01-05T08:00:00Z", "created_at": "2026-01-02T00:00:00Z", "comments": 0, "body": "", "user": {"login": "octocat"},
+    "node_id": "I_kwXYZ", "labels": [], "assignees": [], "milestone": null
+  },
+  "labels": [{"name": "bug"}, {"name": "enhancement"}],
+  "milestones": [{"number": 1, "title": "v1.0"}, {"number": 2, "title": "v2.0"}],
+  "collaborators": [{"login": "octocat"}, {"login": "monalisa"}],
+  "projects_v2": [{"id": "PVT_1", "title": "Roadmap", "number": 1}],
+  "repo_full": {"default_branch": "main"},
+  "search_result": {"items": [], "total_count": 0},
+  "repo_object": {
+    "full_name": "octocat/hello-world", "name": "hello-world", "description": "My first repository",
+    "private": false, "stargazers_count": 42, "forks_count": 7, "language": "Python",
+    "html_url": "https://github.com/octocat/hello-world", "clone_url": "https://github.com/octocat/hello-world.git",
+    "ssh_url": "git@github.com:octocat/hello-world.git", "pushed_at": "2026-01-10T12:00:00Z", "created_at": "2026-01-01T00:00:00Z",
+    "owner": {"login": "octocat"}, "default_branch": "main"
+  },
+  "repo_private": {
+    "full_name": "octocat/secret-project", "name": "secret-project", "description": null,
+    "private": true, "stargazers_count": 0, "forks_count": 0, "language": null,
+    "html_url": "https://github.com/octocat/secret-project", "clone_url": "https://github.com/octocat/secret-project.git",
+    "ssh_url": "git@github.com:octocat/secret-project.git", "pushed_at": "2026-01-05T00:00:00Z", "created_at": "2025-12-01T00:00:00Z",
+    "owner": {"login": "octocat"}, "default_branch": "main"
+  },
+  "readme_response": {"content": "IyBoZWxsby13b3JsZA0KDQpNeSBmaXJzdCByZXBvc2l0b3J5Lg==", "encoding": "base64"},
+  "notif_issue": {
+    "id": "123456789", "unread": true, "reason": "mention", "updated_at": "2026-01-10T09:00:00Z",
+    "subject": {"title": "Something is broken", "url": "https://api.github.com/repos/octocat/hello-world/issues/7", "type": "Issue"},
+    "repository": {"full_name": "octocat/hello-world"}
+  },
+  "notif_pr": {
+    "id": "987654321", "unread": true, "reason": "review_requested", "updated_at": "2026-01-10T10:00:00Z",
+    "subject": {"title": "Fix the thing", "url": "https://api.github.com/repos/octocat/hello-world/pulls/42", "type": "PullRequest"},
+    "repository": {"full_name": "octocat/hello-world"}
+  },
+  "notif_release": {
+    "id": "555555555", "unread": false, "reason": "subscribed", "updated_at": "2026-01-09T00:00:00Z",
+    "subject": {"title": "v2.0.0", "url": "https://api.github.com/repos/octocat/hello-world/releases/10", "type": "Release"},
+    "repository": {"full_name": "octocat/hello-world"}
+  },
+  "run_queued": {
+    "id": 1001, "name": "CI", "status": "queued", "conclusion": null, "head_branch": "main", "head_sha": "abc1234def",
+    "head_commit": {"message": "Fix the thing\n\nlonger body"}, "html_url": "https://github.com/octocat/hello-world/actions/runs/1001",
+    "updated_at": "2026-01-10T12:00:00Z"
+  },
+  "run_success": {
+    "id": 1002, "name": "CI", "status": "completed", "conclusion": "success", "head_branch": "main", "head_sha": "def5678abc",
+    "head_commit": {"message": "Add the feature"}, "html_url": "https://github.com/octocat/hello-world/actions/runs/1002",
+    "updated_at": "2026-01-10T11:00:00Z"
+  },
+  "run_failure": {
+    "id": 1003, "name": "CI", "status": "completed", "conclusion": "failure", "head_branch": "fix-branch", "head_sha": "9998887776",
+    "head_commit": {"message": "Break the thing"}, "html_url": "https://github.com/octocat/hello-world/actions/runs/1003",
+    "updated_at": "2026-01-10T10:00:00Z"
+  },
+  "workflows_list": {
+    "total_count": 1,
+    "workflows": [{"id": 55, "name": "CI", "path": ".github/workflows/ci.yml", "state": "active",
+                   "html_url": "https://github.com/octocat/hello-world/actions/workflows/ci.yml"}]
+  },
+  "workflows_list_with_malformed_entry": {
+    "total_count": 2,
+    "workflows": [{"id": 55, "name": "CI", "path": ".github/workflows/ci.yml", "state": "active"}, {"id": 56, "name": "Weird"}]
+  },
+  "discussion_node": {
+    "id": "D_kwABC", "title": "How do I configure X?", "publishedAt": "2026-01-08T00:00:00Z",
+    "url": "https://github.com/octocat/hello-world/discussions/5", "upvoteCount": 3,
+    "repository": {"nameWithOwner": "octocat/hello-world"}, "category": {"name": "Q&A"},
+    "comments": {"totalCount": 2}, "answer": {"id": "DC_1"}, "author": {"login": "octocat"}
+  },
+  "discussion_node_unanswered": {
+    "id": "D_kwDEF", "title": "Feature idea: Y", "publishedAt": "2026-01-09T00:00:00Z",
+    "url": "https://github.com/octocat/hello-world/discussions/6", "upvoteCount": 0,
+    "repository": {"nameWithOwner": "octocat/hello-world"}, "category": {"name": "Ideas"},
+    "comments": {"totalCount": 0}, "answer": null, "author": {"login": "someone"}
+  },
+  "project_open": {
+    "id": "PVT_kwABC", "title": "Roadmap", "public": true, "closed": false, "shortDescription": "Q1 plan",
+    "url": "https://github.com/users/octocat/projects/1", "createdAt": "2026-01-01T00:00:00Z", "updatedAt": "2026-01-08T00:00:00Z",
+    "creator": {"login": "octocat"}, "viewerCanClose": true, "viewerCanUpdate": true, "viewerCanReopen": false
+  },
+  "project_closed": {
+    "id": "PVT_kwDEF", "title": "Old Board", "public": false, "closed": true, "shortDescription": "",
+    "url": "https://github.com/users/octocat/projects/2", "createdAt": "2025-12-01T00:00:00Z", "updatedAt": "2025-12-15T00:00:00Z",
+    "creator": {"login": "octocat"}, "viewerCanClose": false, "viewerCanUpdate": true, "viewerCanReopen": true
+  },
+  "project_details": {
+    "id": "PVT_kwABC", "title": "Roadmap", "public": true, "closed": false, "shortDescription": "Q1 plan",
+    "readme": "# Roadmap\n\nFirst milestone.", "url": "https://github.com/users/octocat/projects/1",
+    "createdAt": "2026-01-01T00:00:00Z", "updatedAt": "2026-01-08T00:00:00Z", "creator": {"login": "octocat"},
+    "viewerCanClose": true, "viewerCanUpdate": true, "viewerCanReopen": false
+  },
+  "package_npm": {
+    "name": "my-lib", "package_type": "npm", "visibility": "public", "version_count": 5,
+    "html_url": "https://github.com/octocat/my-lib/packages/1", "created_at": "2026-01-01T00:00:00Z", "updated_at": "2026-01-08T00:00:00Z",
+    "repository": {"full_name": "octocat/my-lib", "html_url": "https://github.com/octocat/my-lib"}
+  },
+  "package_container_private": {
+    "name": "internal-tool", "package_type": "container", "visibility": "private",
+    "html_url": "https://github.com/octocat/internal/packages/2", "created_at": "2026-01-02T00:00:00Z", "updated_at": "2026-01-09T00:00:00Z",
+    "repository": null
+  },
+  "package_version": {
+    "name": "1.2.3", "html_url": "https://github.com/octocat/my-lib/packages/1?version=1.2.3",
+    "created_at": "2026-01-05T00:00:00Z", "metadata": {"container": {"tags": ["1.2.3", "latest"]}}
+  },
+  "viewer_stats": {
+    "login": "octocat", "followers": {"totalCount": 120}, "following": {"totalCount": 30},
+    "starredRepositories": {"totalCount": 12}, "pullRequestsAuthored": {"totalCount": 40},
+    "pullRequestsMerged": {"totalCount": 30}, "pullRequestsOpen": {"totalCount": 4},
+    "issuesAuthored": {"totalCount": 25}, "issuesOpen": {"totalCount": 7},
+    "contributionsCollection": {"totalCommitContributions": 512},
+    "publicRepos": {"totalCount": 8}, "ownedRepositories": {"totalCount": 15}
+  }
+}
